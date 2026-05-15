@@ -20,7 +20,6 @@ st.write("\n")
 
 col1, col2, col3 = st.columns([2, 2, 2],gap="medium",vertical_alignment='center',border=True)
 col1.subheader("royal enfild")
-col1.image("artifacts/images/c:\Users\admin\Downloads\Royal-Enfield-Meteor-350-Supernova-Black-1758103540793.webp")
 col2.subheader("sport bikes")
 col2.image("artifacts/images/c:\Users\admin\Downloads\sports bike.avif")
 col3.subheader("xplus bikes")
